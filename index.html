@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanzania Safari | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="ticker-wrap">
+        <div class="flag-cap cap-left"></div>
+        <div class="ticker">
+            Welcome Tanzania • The Land of Serengeti, Kilimanjaro and Zanzibar • Experience the Soul of Africa • Your Dream Adventure Awaits •
+        </div>
+        <div class="flag-cap cap-right"></div>
+    </div>
+
+    <header id="mainHeader">
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Logo" style="height: 45px; vertical-align: middle; margin-right: 10px;">
+            Tanzania<span>Safari</span>
+        </a>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="slider-container">
+        <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/hero1.jpg');">
+            <div class="slide-content"><h1>Unforgettable journeys in the soul of Tanzania.</h1><a href="#explore" class="btn">Start Adventure</a></div>
+        </div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/hero2.jpg');">
+            <div class="slide-content"><h1>Zanzibar <span>Where spice meets the sea.</span></h1><a href="#explore" class="btn">Explore Islands</a></div>
+        </div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/hero3.jpg');">
+            <div class="slide-content"><h1>Echoes of culture, spirit, and untamed beauty.</h1><a href="#explore" class="btn">Book a Climb</a></div>
+        </div>
+        <button class="prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button class="next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <section id="explore" class="container">
+        <h2 style="text-align: center; margin-bottom: 50px; font-family: 'Playfair Display', serif; font-size: 2.8rem;">Some tourist sites in Tanzania</h2>
+        <div class="grid">
+            <div class="card reveal">
+                <div class="img-container"><img src="images/picha1.jpg" alt="Serengeti"></div>
+                <div class="card-body">
+                    <h3 style="color: var(--primary); margin-bottom: 10px;">Serengeti National Park</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Experience the world's most iconic wilderness. Witness the Great Migration, where millions of wildebeest alongside the mighty Big Five.</p>
+                </div>
+            </div>
+            <div class="card reveal">
+                <div class="img-container"><img src="images/picha2.jpg" alt="Zanzibar"></div>
+                <div class="card-body">
+                    <h3 style="color: var(--primary); margin-bottom: 10px;">Zanzibar Archipelago</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Escape to pristine white-sand beaches and turquoise waters. Discover the aromatic spice farms and historical charm of Stone Town.</p>
+                </div>
+            </div>
+            <div class="card reveal">
+                <div class="img-container"><img src="images/picha3.jpg" alt="Ngorongoro"></div>
+                <div class="card-body">
+                    <h3 style="color: var(--primary); margin-bottom: 10px;">Ngorongoro Crater</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Descend into the world's largest unbroken volcanic caldera. A natural sanctuary hosting a dense population of lions and rhinos.</p>
+                </div>
+            </div>
+            <div class="card reveal">
+                <div class="img-container"><img src="images/picha4.jpg" alt="Kilimanjaro"></div>
+                <div class="card-body">
+                    <h3 style="color: var(--primary); margin-bottom: 10px;">Mount Kilimanjaro</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Stand on the Roof of Africa. Challenge yourself to conquer Uhuru Peak, the highest free-standing mountain in the world.</p>
+                </div>
+            </div>
+            <div class="card reveal">
+                <div class="img-container"><img src="images/picha5.jpg" alt="Lake Manyara"></div>
+                <div class="card-body">
+                    <h3 style="color: var(--primary); margin-bottom: 10px;">Lake Manyara</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">A bird watcher's paradise famous for its legendary tree-climbing lions and vast pink horizons of flamingos dancing along the shores.</p>
+                </div>
+            </div>
+            <div class="card reveal">
+                <div class="img-container"><img src="images/picha6.jpg" alt="Mikumi"></div>
+                <div class="card-body">
+                    <h3 style="color: var(--primary); margin-bottom: 10px;">Mikumi National Park</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">The most accessible gateway to wildlife. Often called the 'Little Serengeti', it offers spectacular views of giraffes and zebras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 we are diploma 1, computer science Group 1 Tourism Project. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
